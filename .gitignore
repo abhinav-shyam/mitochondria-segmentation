@@ -1,0 +1,8 @@
+__pycache__/
+.vscode/
+generated_patches/
+test/
+train/
+mitochondria_test.hdf5
+
+
